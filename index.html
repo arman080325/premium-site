@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio — Home</title>
+  <meta name="description" content="A premium cinematic landing experience." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <!-- Two stacked videos that crossfade into each other forever -->
+    <div class="hero__stage" aria-hidden="true">
+      <video
+        class="hero__video is-active"
+        data-index="0"
+        muted playsinline autoplay preload="auto"
+        poster="videos/poster.jpg">
+        <source src="videos/reel1.mp4" type="video/mp4" />
+      </video>
+      <video
+        class="hero__video"
+        data-index="1"
+        muted playsinline preload="auto">
+        <source src="videos/reel2.mp4" type="video/mp4" />
+      </video>
+
+      <!-- legibility & cinematic grade -->
+      <div class="hero__scrim"></div>
+      <div class="hero__vignette"></div>
+      <div class="hero__grain"></div>
+    </div>
+
+    <!-- Overlay UI -->
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="Home">
+        <span class="brand__mark"></span>
+        <span class="brand__name">STUDIO</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero__content">
+      <p class="eyebrow">Cinematic · 9:16 · Looping</p>
+      <h1 class="headline">
+        Motion that<br /><em>lingers.</em>
+      </h1>
+      <p class="sub">Your space to build on. Drop your real content in — the stage is set.</p>
+    </div>
+
+    <!-- which reel is playing + scroll cue -->
+    <footer class="hero__footer">
+      <div class="reels" aria-hidden="true">
+        <span class="reel-bar" data-bar="0"><span class="reel-bar__fill"></span></span>
+        <span class="reel-bar" data-bar="1"><span class="reel-bar__fill"></span></span>
+      </div>
+      <a class="scrollcue" href="#next" aria-label="Scroll down">
+        <span>Scroll</span>
+        <span class="scrollcue__line"></span>
+      </a>
+    </footer>
+  </section>
+
+  <!-- Placeholder for whatever you add next -->
+  <section class="next" id="next">
+    <p>Build your next section here.</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
